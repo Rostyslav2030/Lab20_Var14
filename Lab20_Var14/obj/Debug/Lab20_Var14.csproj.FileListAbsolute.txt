@@ -1,0 +1,7 @@
+C:\Users\Rostyslav\source\repos\Lab20_Var14\Lab20_Var14\bin\Debug\Lab20_Var14.exe.config
+C:\Users\Rostyslav\source\repos\Lab20_Var14\Lab20_Var14\bin\Debug\Lab20_Var14.exe
+C:\Users\Rostyslav\source\repos\Lab20_Var14\Lab20_Var14\bin\Debug\Lab20_Var14.pdb
+C:\Users\Rostyslav\source\repos\Lab20_Var14\Lab20_Var14\obj\Debug\Lab20_Var14.csproj.AssemblyReference.cache
+C:\Users\Rostyslav\source\repos\Lab20_Var14\Lab20_Var14\obj\Debug\Lab20_Var14.csproj.CoreCompileInputs.cache
+C:\Users\Rostyslav\source\repos\Lab20_Var14\Lab20_Var14\obj\Debug\Lab20_Var14.exe
+C:\Users\Rostyslav\source\repos\Lab20_Var14\Lab20_Var14\obj\Debug\Lab20_Var14.pdb
